@@ -1,3 +1,3 @@
 ## W rozsuwanym menu...
 
-W tym menu możliwe jest uruchomienie mechanizmu robienia (i zapisywanie) zdjęcia, jak również i opcja od wyczyszczenia wcześniej zapisanych danych postojowych.
+Aplikacja posiada menu, oferujące dodatkowe opcje. W tym menu możliwe jest uruchomienie mechanizmu robienia (i zapisywanie) zdjęcia, jak również i opcja od wyczyszczenia wcześniej zapisanych danych postojowych.
